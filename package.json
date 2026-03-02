@@ -1,0 +1,25 @@
+{
+  "name": "iflow-multi-account-proxy",
+  "version": "1.0.0",
+  "description": "Multi-account proxy service for iFlow CLI with load balancing",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc && npm run copy-static",
+    "copy-static": "node -e \"const fs=require('fs'); const path=require('path'); const src=path.join(__dirname,'src','public'); const dest=path.join(__dirname,'dist','public'); if(fs.existsSync(src)){ if(!fs.existsSync(dest)) fs.mkdirSync(dest,{recursive:true}); fs.cpSync(src,dest,{recursive:true}); }\"",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.14.2",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/ws": "^8.5.10",
+    "@types/uuid": "^9.0.7",
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.2",
+    "ts-node": "^10.9.2"
+  }
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "acc_18f3f8e670254adc80fa27f63080e95d",
+    "name": "????",
+    "token": "test-token-123",
+    "baseUrl": "https://apis.iflow.cn/v1",
+    "enabled": true,
+    "createdAt": "2026-03-02T03:48:11.719Z",
+    "updatedAt": "2026-03-02T03:48:11.719Z",
+    "usageCount": 2,
+    "lastUsedAt": "2026-03-02T04:10:39.408Z"
+  },
+  {
+    "id": "acc_35869b89bc084f9f8f52dd3caa4964e2",
+    "name": "????",
+    "token": "test-token-123",
+    "baseUrl": "https://apis.iflow.cn/v1",
+    "enabled": true,
+    "createdAt": "2026-03-02T04:00:33.624Z",
+    "updatedAt": "2026-03-02T04:00:33.625Z",
+    "usageCount": 1,
+    "lastUsedAt": "2026-03-02T04:10:45.573Z"
+  }
+]
